@@ -15,7 +15,8 @@ Friend Module ModSecret
 
 #Region "网络鉴权"
 
-    Public Const HasDeveloperKey As Boolean = False
+    '开源版恢复 Minecraft 本体及整合包下载功能（原版在此处关闭下载入口）
+    Public Const HasDeveloperKey As Boolean = True
 
     Friend Function SecretCdnSign(UrlWithMark As String) As String
         If Not UrlWithMark.EndsWithF("{CDN}") Then Return UrlWithMark
